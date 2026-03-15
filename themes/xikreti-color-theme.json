@@ -1,0 +1,1229 @@
+{
+  "name": "Xikreti",
+  "type": "dark",
+  "semanticHighlighting": true,
+  "colors": {
+    // ── INTERFACE GERAL ───────────────────────────────────────────────────────
+    "focusBorder": "#1f212b", // borda de foco
+    "foreground": "#ffffff", // texto padrão da UI
+    "widget.shadow": "#2a2139", // sombra de widgets
+    "selection.background": "#ffffff20", // seleção geral
+    "errorForeground": "#fe4450", // texto de ERRO (VERMELHO)
+    // ── LINKS ─────────────────────────────────────────────────────────────────
+    "textLink.activeForeground": "#ff7edb", // link ativo - PINK
+    "textLink.foreground": "#2bff88", // link normal - VERDE NEON
+    // ── BOTÕES ────────────────────────────────────────────────────────────────
+    "button.background": "#614D85",
+    "button.foreground": "#ffffff",
+    "button.hoverBackground": "#7B63A0",
+    // ── DROPDOWNS ─────────────────────────────────────────────────────────────
+    "dropdown.background": "#232530",
+    "dropdown.listBackground": "#2a2139",
+    "dropdown.foreground": "#ffffff",
+    // ── INPUTS ────────────────────────────────────────────────────────────────
+    "input.background": "#2a2139",
+    "input.foreground": "#ffffff",
+    "input.placeholderForeground": "#ffffff50",
+    "inputOption.activeBorder": "#ff7edb99",
+    "inputValidation.errorBackground": "#fe445080", // erro de validação - VERMELHO
+    "inputValidation.errorBorder": "#fe4450", // borda erro - VERMELHO
+    "inputValidation.warningBackground": "#fede5d40",
+    "inputValidation.warningBorder": "#fede5d",
+    "inputValidation.infoBackground": "#03edf940",
+    "inputValidation.infoBorder": "#03edf9",
+    // ── SCROLLBAR ─────────────────────────────────────────────────────────────
+    "scrollbar.shadow": "#2a2139",
+    "scrollbarSlider.activeBackground": "#9d8bca20",
+    "scrollbarSlider.background": "#9d8bca30",
+    "scrollbarSlider.hoverBackground": "#9d8bca50",
+    // ── BADGES ────────────────────────────────────────────────────────────────
+    "badge.foreground": "#ffffff",
+    "badge.background": "#2a2139",
+    "progressBar.background": "#2bff88", // barra de progresso - VERDE NEON
+    // ── LISTAS (Explorer, busca) ───────────────────────────────────────────────
+    "list.activeSelectionBackground": "#ffffff20",
+    "list.activeSelectionForeground": "#ffffff",
+    "list.dropBackground": "#34294f66",
+    "list.focusBackground": "#ffffff20",
+    "list.focusForeground": "#ffffff",
+    "list.highlightForeground": "#2bff88", // match de busca - VERDE NEON
+    "list.hoverBackground": "#37294d99",
+    "list.hoverForeground": "#ffffff",
+    "list.inactiveSelectionBackground": "#ffffff20",
+    "list.inactiveSelectionForeground": "#ffffff",
+    "list.inactiveFocusBackground": "#2a213999",
+    "list.errorForeground": "#fe4450E6", // arquivo com erro - VERMELHO
+    "list.warningForeground": "#fede5dbb", // arquivo com aviso - AMARELO
+    // ── ACTIVITY BAR ──────────────────────────────────────────────────────────
+    "activityBar.background": "#171520",
+    "activityBar.dropBackground": "#34294f66",
+    "activityBar.foreground": "#ffffffCC",
+    "activityBar.border": "#00000000",
+    "activityBarBadge.background": "#2bff88", // badge de notificação - VERDE NEON
+    "activityBarBadge.foreground": "#2a2139",
+    // ── SIDEBAR ───────────────────────────────────────────────────────────────
+    "sideBar.background": "#241b2f",
+    "sideBar.foreground": "#ffffff99",
+    "sideBar.dropBackground": "#34294f4c",
+    "sideBar.border": "#00000000",
+    "sideBarSectionHeader.background": "#241b2f",
+    "sideBarSectionHeader.foreground": "#ffffffca",
+    "sideBarTitle.foreground": "#ffffffca",
+    // ── MENUS ─────────────────────────────────────────────────────────────────
+    "menu.background": "#463465",
+    "menu.foreground": "#ffffff",
+    "menu.selectionBackground": "#ffffff20",
+    "menu.selectionForeground": "#ffffff",
+    "menu.separatorBackground": "#ffffff20",
+    // ── GRUPOS E ABAS ─────────────────────────────────────────────────────────
+    "editorGroup.border": "#495495",
+    "editorGroup.dropBackground": "#4954954a",
+    "editorGroupHeader.tabsBackground": "#241b2f",
+    "editorGroupHeader.noTabsBackground": "#241b2f",
+    "tab.border": "#241b2f00",
+    "tab.activeBorder": "#880088",
+    "tab.inactiveBackground": "#262335",
+    "tab.activeBackground": "#262335",
+    "tab.activeForeground": "#ffffffee",
+    "tab.inactiveForeground": "#ffffff80",
+    "tab.unfocusedActiveForeground": "#ffffff99",
+    "tab.unfocusedInactiveForeground": "#ffffff50",
+    // ── EDITOR ────────────────────────────────────────────────────────────────
+    "editor.background": "#262335", // fundo do editor
+    "editor.foreground": "#ffffff",
+    "editorLineNumber.foreground": "#ffffff73",
+    "editorLineNumber.activeForeground": "#ffffffcc",
+    "editorCursor.background": "#241b2f",
+    "editorCursor.foreground": "#2bff88", // cursor - VERDE NEON
+    "editor.selectionBackground": "#ffffff20",
+    "editor.selectionHighlightBackground": "#ffffff20",
+    "editor.inactiveSelectionBackground": "#ffffff10",
+    "editor.wordHighlightBackground": "#34294f88",
+    "editor.wordHighlightStrongBackground": "#34294f88",
+    "editor.findMatchBackground": "#D18616bb",
+    "editor.findMatchHighlightBackground": "#D1861655",
+    "editor.findRangeHighlightBackground": "#34294f1a",
+    "editor.hoverHighlightBackground": "#463564",
+    "editor.lineHighlightBackground": "#34294f33",
+    "editor.lineHighlightBorder": "#7059AB66",
+    "editor.rangeHighlightBackground": "#49549539",
+    "editorIndentGuide.background": "#444251",
+    "editorIndentGuide.activeBackground": "#A148AB80",
+    "editorRuler.foreground": "#A148AB80",
+    "editorCodeLens.foreground": "#ffffff7c",
+    "editorBracketMatch.background": "#34294f66",
+    "editorBracketMatch.border": "#495495",
+    // ── OVERVIEW RULER (barra fina à direita) ─────────────────────────────────
+    "editorOverviewRuler.border": "#34294fb3",
+    "editorOverviewRuler.findMatchForeground": "#D1861699",
+    "editorOverviewRuler.modifiedForeground": "#b893ce99",
+    "editorOverviewRuler.addedForeground": "#09f7a099",
+    "editorOverviewRuler.deletedForeground": "#fe445099", // deletado - VERMELHO
+    "editorOverviewRuler.errorForeground": "#fe4450dd", // erro - VERMELHO
+    "editorOverviewRuler.warningForeground": "#fede5dcc", // aviso - AMARELO
+    "editorOverviewRuler.infoForeground": "#03edf9cc",
+    // ── SQUIGGLES (linhas onduladas) ──────────────────────────────────────────
+    "editorError.foreground": "#fe4450", // erro de código - VERMELHO
+    "editorWarning.foreground": "#fede5dcc", // aviso - AMARELO
+    "editorInfo.foreground": "#03edf9cc",
+    "editorHint.foreground": "#ff7edbcc",
+    // ── GUTTER (margem esquerda — git, breakpoints) ───────────────────────────
+    "editorGutter.modifiedBackground": "#b893ce8f",
+    "editorGutter.addedBackground": "#206d4bd6",
+    "editorGutter.deletedBackground": "#fe445099", // linha removida - VERMELHO
+    "editorGutter.background": "#262335",
+    // ── DIFF EDITOR ───────────────────────────────────────────────────────────
+    "diffEditor.insertedTextBackground": "#0beb9935", // inserido - verde
+    "diffEditor.removedTextBackground": "#fe445035", // removido - VERMELHO
+    // ── WIDGETS (autocomplete, hover) ─────────────────────────────────────────
+    "editorWidget.background": "#171520DC",
+    "editorWidget.border": "#ffffff22",
+    "editorWidget.resizeBorder": "#ffffff44",
+    "editorSuggestWidget.highlightForeground": "#2bff88", // destaque autocomplete - VERDE NEON
+    "editorSuggestWidget.selectedBackground": "#ffffff36",
+    "editorSuggestWidget.background": "#171520DC",
+    "editorSuggestWidget.border": "#ffffff22",
+    "editorSuggestWidget.foreground": "#ffffff",
+    "editorHoverWidget.background": "#171520DC",
+    "editorHoverWidget.border": "#ffffff22",
+    // ── PEEK VIEW ─────────────────────────────────────────────────────────────
+    "peekView.border": "#495495",
+    "peekViewEditor.background": "#232530",
+    "peekViewEditor.matchHighlightBackground": "#D18616bb",
+    "peekViewResult.background": "#232530",
+    "peekViewResult.matchHighlightBackground": "#D1861655",
+    "peekViewResult.selectionBackground": "#2a213980",
+    "peekViewTitle.background": "#232530",
+    // ── PAINEL (Terminal, Output, Problems) ───────────────────────────────────
+    "panelTitle.activeBorder": "#2bff88", // aba ativa do painel - VERDE NEON
+    "panelTitle.activeForeground": "#ffffff",
+    "panelTitle.inactiveForeground": "#ffffff80",
+    "panel.background": "#241b2f",
+    "panel.border": "#495495",
+    // ── BARRA DE STATUS ───────────────────────────────────────────────────────
+    "statusBar.background": "#241b2f",
+    "statusBar.foreground": "#ffffff80",
+    "statusBar.debuggingBackground": "#2bff88", // debug ativo - VERDE NEON
+    "statusBar.debuggingForeground": "#08080f",
+    "statusBar.noFolderBackground": "#241b2f",
+    "statusBar.border": "#00000000",
+    "statusBarItem.activeBackground": "#ffffff20",
+    "statusBarItem.hoverBackground": "#ffffff10",
+    "statusBarItem.prominentBackground": "#2a2139",
+    "statusBarItem.prominentHoverBackground": "#34294f",
+    "statusBarItem.remoteBackground": "#2bff88", // SSH/Remote - VERDE NEON
+    "statusBarItem.remoteForeground": "#08080f",
+    // ── BARRA DE TÍTULO ───────────────────────────────────────────────────────
+    "titleBar.activeBackground": "#241b2f",
+    "titleBar.activeForeground": "#ffffff",
+    "titleBar.inactiveBackground": "#241b2f",
+    "titleBar.inactiveForeground": "#ffffff80",
+    // ── EXTENSÕES ─────────────────────────────────────────────────────────────
+    "extensionButton.prominentBackground": "#2bff88", // botão instalar - VERDE NEON
+    "extensionButton.prominentForeground": "#08080f",
+    "extensionButton.prominentHoverBackground": "#00e676",
+    "pickerGroup.foreground": "#2bff88ea", // grupo no Ctrl+P - VERDE NEON
+    // ── QUICK INPUT / COMMAND PALETTE ─────────────────────────────────────────
+    "quickInput.background": "#232530",
+    "quickInput.foreground": "#ffffff",
+    "quickInputHighlightForeground": "#2bff88",
+    // ── TERMINAL ──────────────────────────────────────────────────────────────
+    "terminal.foreground": "#ffffff",
+    "terminal.ansiBlack": "#2a2139",
+    "terminal.ansiBlue": "#03edf9",
+    "terminal.ansiBrightBlue": "#03edf9",
+    "terminal.ansiBrightCyan": "#03edf9",
+    "terminal.ansiBrightGreen": "#2bff88",
+    "terminal.ansiBrightMagenta": "#ff7edb",
+    "terminal.ansiBrightRed": "#fe4450", // ANSI bright red - VERMELHO
+    "terminal.ansiBrightYellow": "#fede5d",
+    "terminal.ansiCyan": "#03edf9",
+    "terminal.ansiGreen": "#2bff88",
+    "terminal.ansiMagenta": "#ff7edb",
+    "terminal.ansiRed": "#fe4450", // ANSI red (stderr) - VERMELHO
+    "terminal.ansiWhite": "#ffffff",
+    "terminal.ansiYellow": "#f3e70f",
+    "terminal.selectionBackground": "#ffffff20",
+    "terminalCursor.background": "#ffffff",
+    "terminalCursor.foreground": "#03edf9",
+    // ── DEBUG ─────────────────────────────────────────────────────────────────
+    "debugToolBar.background": "#463465",
+    "debugExceptionWidget.background": "#2a2139",
+    "debugExceptionWidget.border": "#fe4450", // exceção/erro - VERMELHO
+    // ── DECORAÇÕES GIT ────────────────────────────────────────────────────────
+    "gitDecoration.modifiedResourceForeground": "#b893ceee",
+    "gitDecoration.deletedResourceForeground": "#fe4450", // arquivo deletado - VERMELHO
+    "gitDecoration.addedResourceForeground": "#2bff88cc",
+    "gitDecoration.untrackedResourceForeground": "#2bff88",
+    "gitDecoration.ignoredResourceForeground": "#ffffff59",
+    "gitDecoration.conflictingResourceForeground": "#fede5d",
+    // ── MINIMAP ───────────────────────────────────────────────────────────────
+    "minimapGutter.addedBackground": "#09f7a099",
+    "minimapGutter.modifiedBackground": "#b893ce",
+    "minimapGutter.deletedBackground": "#fe4450", // deletado - VERMELHO
+    "minimap.findMatchHighlight": "#D18616bb",
+    "minimap.selectionHighlight": "#ffffff20",
+    // ── BREADCRUMBS ───────────────────────────────────────────────────────────
+    "breadcrumb.foreground": "#ffffff80",
+    "breadcrumb.focusForeground": "#ffffff",
+    "breadcrumb.activeSelectionForeground": "#ffffff",
+    "breadcrumbPicker.background": "#232530",
+    // ── NOTIFICAÇÕES ──────────────────────────────────────────────────────────
+    "notificationCenter.border": "#495495",
+    "notificationCenterHeader.background": "#241b2f",
+    "notificationCenterHeader.foreground": "#ffffffca",
+    "notifications.background": "#241b2f",
+    "notifications.border": "#495495",
+    "notifications.foreground": "#ffffff",
+    "notificationsErrorIcon.foreground": "#fe4450", // ícone de erro - VERMELHO
+    "notificationsWarningIcon.foreground": "#fede5d",
+    "notificationsInfoIcon.foreground": "#03edf9",
+    // ── GRÁFICOS ──────────────────────────────────────────────────────────────
+    "charts.red": "#fe4450",
+    "charts.blue": "#03edf9",
+    "charts.green": "#2bff88",
+    "charts.yellow": "#fede5d",
+    "charts.orange": "#ff8b39",
+    "charts.purple": "#bf5fff",
+    "charts.foreground": "#ffffff"
+  },
+  // ============================================================================
+  // TOKEN COLORS — sintaxe do código
+  // PALETA RESUMIDA:
+  //   #bf5fff = ROXO FORTE  → tags HTML/XML, tipos, classes, CSS props, JSON keys
+  //   #2bff88 = VERDE NEON  → constantes, números, booleanos, regex, cursor
+  //   #36f9f6 = CIANO       → funções, colchetes de tags
+  //   #ff7edb = PINK/ROSA   → variáveis, propriedades de objeto
+  //   #fede5d = AMARELO     → palavras-chave, operadores, storage
+  //   #ff8b39 = LARANJA     → strings
+  //   #848bbd = ROXO CINZA  → comentários (itálico)
+  //   #fe4450 = VERMELHO    → SOMENTE erros/inválidos
+  // ============================================================================
+  "tokenColors": [
+    {
+      // Comentários — ROXO ACINZENTADO itálico
+      "name": "Comentário",
+      "scope": [
+        "comment",
+        "string.quoted.docstring.multi.python",
+        "string.quoted.docstring.multi.python punctuation.definition.string.begin.python",
+        "string.quoted.docstring.multi.python punctuation.definition.string.end.python"
+      ],
+      "settings": {
+        "foreground": "#848bbd",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      // Strings (textos entre aspas) — LARANJA
+      "name": "String",
+      "scope": [
+        "string.quoted",
+        "string.template",
+        "punctuation.definition.string"
+      ],
+      "settings": {
+        "foreground": "#ff8b39"
+      }
+    },
+    {
+      // Texto dentro de template literals — CINZA
+      "name": "Texto dentro de template literal",
+      "scope": "string.template meta.embedded.line",
+      "settings": {
+        "foreground": "#b6b1b1"
+      }
+    },
+    {
+      // Variáveis em geral — PINK/ROSA
+      "name": "Variável",
+      "scope": [
+        "variable",
+        "entity.name.variable"
+      ],
+      "settings": {
+        "foreground": "#ff7edb"
+      }
+    },
+    {
+      // this, self, super — ROXO FORTE negrito
+      "name": "Variável de linguagem (this, self)",
+      "scope": "variable.language",
+      "settings": {
+        "foreground": "#bf5fff",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      // Parâmetros de função — itálico
+      "name": "Parâmetro de função",
+      "scope": "variable.parameter",
+      "settings": {
+        "fontStyle": "italic"
+      }
+    },
+    {
+      // var, let, const, function, class — AMARELO NEON
+      "name": "Storage (var, let, const, function)",
+      "scope": [
+        "storage.type",
+        "storage.modifier"
+      ],
+      "settings": {
+        "foreground": "#fede5d"
+      }
+    },
+    {
+      // Constantes em geral — VERDE NEON
+      "name": "Constante",
+      "scope": "constant",
+      "settings": {
+        "foreground": "#2bff88"
+      }
+    },
+    {
+      // Regex — VERDE NEON
+      "name": "Regex (expressão regular)",
+      "scope": "string.regexp",
+      "settings": {
+        "foreground": "#2bff88"
+      }
+    },
+    {
+      // Números — VERDE NEON
+      "name": "Número",
+      "scope": "constant.numeric",
+      "settings": {
+        "foreground": "#2bff88"
+      }
+    },
+    {
+      // true, false, null — VERDE NEON
+      "name": "Constante de linguagem (true, false, null)",
+      "scope": "constant.language",
+      "settings": {
+        "foreground": "#2bff88"
+      }
+    },
+    {
+      // \n, \t, \\ — CIANO
+      "name": "Escape de caractere (\\n, \\t)",
+      "scope": "constant.character.escape",
+      "settings": {
+        "foreground": "#36f9f6"
+      }
+    },
+    {
+      // Nome de entidade genérico — ROXO FORTE
+      "name": "Entidade (nome genérico)",
+      "scope": "entity.name",
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // Tags HTML e XML (<div>, <p>, <span>) — ROXO FORTE
+      "name": "Tag HTML/XML (<div>, <span>)",
+      "scope": [
+        "entity.name.tag",
+        "entity.name.tag.html",
+        "entity.name.tag.xml",
+        "entity.name.tag.js",
+        "entity.name.tag.tsx",
+        "entity.name.tag.jsx",
+        "entity.name.tag.css"
+      ],
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // Colchetes angulares < > /> — CIANO
+      "name": "Colchetes de tag (< > />)",
+      "scope": [
+        "punctuation.definition.tag",
+        "punctuation.definition.tag.begin",
+        "punctuation.definition.tag.end",
+        "punctuation.definition.tag.html",
+        "meta.tag punctuation.definition.tag"
+      ],
+      "settings": {
+        "foreground": "#36f9f6"
+      }
+    },
+    {
+      // Atributos de tags (class=, id=, src=) — AMARELO NEON
+      "name": "Atributo de tag",
+      "scope": "entity.other.attribute-name",
+      "settings": {
+        "foreground": "#fede5d"
+      }
+    },
+    {
+      // Atributos HTML especificamente — AMARELO NEON itálico
+      "name": "Atributo de tag HTML (itálico)",
+      "scope": "entity.other.attribute-name.html",
+      "settings": {
+        "foreground": "#fede5d",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      // Classes e tipos (TypeScript, Java, C#) — ROXO FORTE
+      "name": "Classe / Tipo",
+      "scope": [
+        "entity.name.type",
+        "meta.attribute.class.html"
+      ],
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // Classe herdada (extends) — VERDE NEON
+      "name": "Classe herdada (extends Classe)",
+      "scope": "entity.other.inherited-class",
+      "settings": {
+        "foreground": "#2bff88"
+      }
+    },
+    {
+      // Funções — CIANO
+      "name": "Função",
+      "scope": [
+        "entity.name.function",
+        "variable.function"
+      ],
+      "settings": {
+        "foreground": "#36f9f6"
+      }
+    },
+    {
+      // import/export JS — ROXO FORTE
+      "name": "JS: import / export",
+      "scope": [
+        "keyword.control.export",
+        "keyword.control.import"
+      ],
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // Números JS — CIANO CLARO
+      "name": "JS: número decimal",
+      "scope": "constant.numeric.decimal.js",
+      "settings": {
+        "foreground": "#2EE2FA"
+      }
+    },
+    {
+      // Palavras-chave (if, else, for, while, return) — AMARELO NEON
+      "name": "Palavra-chave",
+      "scope": "keyword",
+      "settings": {
+        "foreground": "#fede5d"
+      }
+    },
+    {
+      // Controle de fluxo — AMARELO NEON
+      "name": "Palavra-chave de controle",
+      "scope": "keyword.control",
+      "settings": {
+        "foreground": "#fede5d"
+      }
+    },
+    {
+      // Operadores (+, -, *, /, ===) — AMARELO NEON
+      "name": "Operador",
+      "scope": "keyword.operator",
+      "settings": {
+        "foreground": "#fede5d"
+      }
+    },
+    {
+      // new, typeof, instanceof — AMARELO NEON
+      "name": "Operador especial (new, typeof)",
+      "scope": [
+        "keyword.operator.new",
+        "keyword.operator.expression",
+        "keyword.operator.logical"
+      ],
+      "settings": {
+        "foreground": "#fede5d"
+      }
+    },
+    {
+      // Unidades CSS (px, em, rem, %) — VERDE NEON
+      "name": "Unidade CSS (px, em, rem, %)",
+      "scope": "keyword.other.unit",
+      "settings": {
+        "foreground": "#2bff88"
+      }
+    },
+    {
+      // Suporte/built-ins genéricos — ROXO FORTE
+      "name": "Suporte (built-ins, stdlib)",
+      "scope": "support",
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // Funções built-in (console.log, Math.max) — CIANO
+      "name": "Função de suporte / built-in",
+      "scope": "support.function",
+      "settings": {
+        "foreground": "#36f9f6"
+      }
+    },
+    {
+      // window, document, process — PINK/ROSA
+      "name": "Variável de suporte (window, document)",
+      "scope": "support.variable",
+      "settings": {
+        "foreground": "#ff7edb"
+      }
+    },
+    {
+      // Propriedades de objetos e CSS — PINK/ROSA
+      "name": "Chave de objeto / propriedade",
+      "scope": [
+        "meta.object-literal.key",
+        "support.type.property-name"
+      ],
+      "settings": {
+        "foreground": "#ff7edb"
+      }
+    },
+    {
+      // Separador : no JSON/CSS — CINZA
+      "name": "Separador chave-valor (:)",
+      "scope": "punctuation.separator.key-value",
+      "settings": {
+        "foreground": "#b6b1b1"
+      }
+    },
+    {
+      // ${} — AMARELO NEON
+      "name": "Pontuação de seção embutida (${})",
+      "scope": "punctuation.section.embedded",
+      "settings": {
+        "foreground": "#fede5d"
+      }
+    },
+    {
+      // ${ ... } delimitadores de template — ROXO FORTE
+      "name": "Delimitadores template expression (${  })",
+      "scope": [
+        "punctuation.definition.template-expression.begin",
+        "punctuation.definition.template-expression.end"
+      ],
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // Propriedades CSS (margin, padding, display, color, font-size...) — ROXO FORTE
+      "name": "Propriedade CSS (margin, display, color...)",
+      "scope": [
+        "support.type.property-name.css",
+        "support.type.property-name.scss",
+        "support.type.property-name.less",
+        "meta.property-name.css"
+      ],
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // Propriedades no JSON — ROXO FORTE
+      "name": "Chave JSON",
+      "scope": "support.type.property-name.json",
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // Cor como constante (#fff) — VERDE NEON
+      "name": "Cor (constante de cor CSS)",
+      "scope": "constant.other.color",
+      "settings": {
+        "foreground": "#2bff88"
+      }
+    },
+    {
+      // Font-family no CSS — VERDE NEON
+      "name": "Nome de fonte CSS (font-family)",
+      "scope": "support.constant.font-name",
+      "settings": {
+        "foreground": "#2bff88"
+      }
+    },
+    {
+      // Seletor #id no CSS — CIANO
+      "name": "CSS: seletor #id",
+      "scope": "entity.other.attribute-name.id",
+      "settings": {
+        "foreground": "#36f9f6"
+      }
+    },
+    {
+      // :hover, ::before — VERDE NEON
+      "name": "CSS: pseudo-classe/elemento (:hover, ::before)",
+      "scope": [
+        "entity.other.attribute-name.pseudo-element",
+        "entity.other.attribute-name.pseudo-class"
+      ],
+      "settings": {
+        "foreground": "#2bff88"
+      }
+    },
+    {
+      // rgb(), hsl() — ROXO FORTE
+      "name": "CSS: funções (rgb, hsl)",
+      "scope": "support.function.misc.css",
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // Valor de propriedade CSS (flex, center, bold...) — VERDE NEON
+      "name": "CSS: valor de propriedade",
+      "scope": "support.constant.property-value.css",
+      "settings": {
+        "foreground": "#2bff88"
+      }
+    },
+    {
+      // Seletor CSS — ROXO FORTE
+      "name": "CSS: seletor (div, span, body)",
+      "scope": "meta.selector.css",
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // .classe no CSS — PINK/ROSA
+      "name": "CSS: seletor .classe",
+      "scope": "entity.other.attribute-name.class.css",
+      "settings": {
+        "foreground": "#ff7edb"
+      }
+    },
+    {
+      // @media — ROXO FORTE itálico
+      "name": "CSS: @media query",
+      "scope": [
+        "keyword.control.at-rule.media.css",
+        "keyword.control.at-rule.css"
+      ],
+      "settings": {
+        "foreground": "#bf5fff",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      // switch/case JS — ROXO FORTE
+      "name": "JS: bloco switch/case",
+      "scope": "switch-block.expr.js",
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // obj.prop no JS — CIANO CLARO
+      "name": "JS: propriedade de objeto (obj.prop)",
+      "scope": "variable.other.constant.property.js, variable.other.property.js",
+      "settings": {
+        "foreground": "#2ee2fa"
+      }
+    },
+    {
+      // # Heading, ## Heading2 — PINK/ROSA
+      "name": "Markdown: cabeçalho (# Título)",
+      "scope": [
+        "markup.heading",
+        "entity.name.section"
+      ],
+      "settings": {
+        "foreground": "#ff7edb"
+      }
+    },
+    {
+      // Texto HTML e operador = — BRANCO
+      "name": "Texto HTML / operador de atribuição",
+      "scope": [
+        "text.html",
+        "keyword.operator.assignment"
+      ],
+      "settings": {
+        "foreground": "#ffffffee"
+      }
+    },
+    {
+      // > Citação — CINZA itálico
+      "name": "Markdown: citação (> blockquote)",
+      "scope": "markup.quote",
+      "settings": {
+        "foreground": "#b6b1b1cc",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      // - item, * item — PINK/ROSA
+      "name": "Markdown: lista (- / *)",
+      "scope": "beginning.punctuation.definition.list",
+      "settings": {
+        "foreground": "#ff7edb"
+      }
+    },
+    {
+      // [texto](url) — VERDE NEON
+      "name": "Markdown: link",
+      "scope": [
+        "markup.underline.link",
+        "string.other.link.description"
+      ],
+      "settings": {
+        "foreground": "#2bff88"
+      }
+    },
+    {
+      // **negrito** — AMARELO NEON
+      "name": "Markdown: negrito",
+      "scope": "markup.bold",
+      "settings": {
+        "foreground": "#fede5d",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      // *itálico* — PINK/ROSA
+      "name": "Markdown: itálico",
+      "scope": "markup.italic",
+      "settings": {
+        "foreground": "#ff7edb",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      // `código inline` — ROXO FORTE
+      "name": "Markdown: código inline",
+      "scope": [
+        "markup.inline.raw",
+        "markup.raw.block"
+      ],
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // --- separador — BRANCO TRANSPARENTE
+      "name": "Markdown: separador (---)",
+      "scope": "meta.separator.markdown",
+      "settings": {
+        "foreground": "#ffffff30"
+      }
+    },
+    {
+      // Python: chamada de função — CIANO
+      "name": "Python: chamada de função",
+      "scope": "meta.function-call.generic.python",
+      "settings": {
+        "foreground": "#36f9f6"
+      }
+    },
+    {
+      // Python: parâmetros — ROXO FORTE
+      "name": "Python: parâmetros da chamada",
+      "scope": "variable.parameter.function-call.python",
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // C#: tipo (int, string, bool) — ROXO FORTE
+      "name": "C#: tipo de armazenamento",
+      "scope": "storage.type.cs",
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // C#: variável local — PINK
+      "name": "C#: variável local",
+      "scope": "entity.name.variable.local.cs",
+      "settings": {
+        "foreground": "#ff7edb"
+      }
+    },
+    {
+      // C#: campos e propriedades — PINK
+      "name": "C#: campos e propriedades",
+      "scope": [
+        "entity.name.variable.field.cs",
+        "entity.name.variable.property.cs"
+      ],
+      "settings": {
+        "foreground": "#ff7edb"
+      }
+    },
+    {
+      // C/C++: #include, #define — ROXO FORTE
+      "name": "C/C++: diretivas (#include, #define)",
+      "scope": [
+        "keyword.control.directive.include.c",
+        "keyword.control.directive.define.c",
+        "keyword.control.directive.include.cpp",
+        "keyword.control.directive.define.cpp"
+      ],
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // C/C++: modificadores (static, extern, const) — ROXO FORTE
+      "name": "C/C++: modificador de armazenamento",
+      "scope": [
+        "storage.modifier.c",
+        "storage.modifier.specifier.const.cpp"
+      ],
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // C++: operadores — AMARELO NEON
+      "name": "C++: operadores",
+      "scope": "source.cpp keyword.operator",
+      "settings": {
+        "foreground": "#fede5d"
+      }
+    },
+    {
+      // C/C++: %d, %s — ROXO FORTE itálico
+      "name": "C/C++: placeholder (%d, %s)",
+      "scope": [
+        "constant.other.placeholder.c",
+        "constant.other.placeholder.cpp"
+      ],
+      "settings": {
+        "foreground": "#bf5fff",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      // SCSS: $variavel — PINK
+      "name": "SCSS/SASS: variável ($var)",
+      "scope": "variable.scss",
+      "settings": {
+        "foreground": "#ff7edb"
+      }
+    },
+    {
+      // SCSS: @mixin — CIANO
+      "name": "SCSS/SASS: mixin",
+      "scope": "entity.name.function.scss",
+      "settings": {
+        "foreground": "#36f9f6"
+      }
+    },
+    {
+      // SCSS: @include — ROXO FORTE itálico
+      "name": "SCSS/SASS: @include",
+      "scope": "keyword.control.at-rule.include.scss",
+      "settings": {
+        "foreground": "#bf5fff",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      // YAML: chave — ROXO FORTE
+      "name": "YAML: chave",
+      "scope": "entity.name.tag.yaml",
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // YAML: âncora — AMARELO NEON
+      "name": "YAML: âncora (&ancora)",
+      "scope": "entity.name.type.anchor.yaml",
+      "settings": {
+        "foreground": "#fede5d"
+      }
+    },
+    {
+      // TOML: chave — ROXO FORTE
+      "name": "TOML: chave",
+      "scope": [
+        "keyword.key.toml",
+        "support.type.property-name.toml"
+      ],
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // Go: nome do pacote — ROXO FORTE
+      "name": "Go: nome do pacote",
+      "scope": "source.go entity.name.package",
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // Go: tipos nativos (int, string, bool) — ROXO FORTE
+      "name": "Go: tipos nativos",
+      "scope": [
+        "storage.type.boolean.go",
+        "storage.type.byte.go",
+        "storage.type.error.go",
+        "storage.type.numeric.go",
+        "storage.type.rune.go",
+        "storage.type.string.go",
+        "storage.type.uintptr.go"
+      ],
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // Rust: lifetime — VERDE NEON itálico
+      "name": "Rust: lifetime ('a)",
+      "scope": "storage.modifier.lifetime.rust",
+      "settings": {
+        "foreground": "#2bff88",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      // Rust: macros (println!) — ROXO FORTE
+      "name": "Rust: macro (println!, vec!)",
+      "scope": "support.function.builtin.rust",
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // TypeScript: anotação de tipo (: string) — VERDE NEON
+      "name": "TypeScript: anotação de tipo",
+      "scope": [
+        "meta.type.annotation.ts",
+        "meta.type.annotation.tsx",
+        "meta.return.type.ts",
+        "meta.return.type.tsx"
+      ],
+      "settings": {
+        "foreground": "#2bff88"
+      }
+    },
+    {
+      // TypeScript: generic (<T>) — CIANO
+      "name": "TypeScript: generic (<T>)",
+      "scope": [
+        "meta.type.parameters.ts",
+        "meta.type.parameters.tsx"
+      ],
+      "settings": {
+        "foreground": "#03edf9"
+      }
+    },
+    {
+      // TypeScript: interface — ROXO FORTE
+      "name": "TypeScript: interface",
+      "scope": [
+        "entity.name.type.interface.ts",
+        "entity.name.type.interface.tsx"
+      ],
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // TypeScript: @decorator — AMARELO itálico
+      "name": "TypeScript: decorator (@Component)",
+      "scope": [
+        "meta.decorator.ts",
+        "meta.decorator.tsx"
+      ],
+      "settings": {
+        "foreground": "#fede5d",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      // Java: @Anotação — AMARELO itálico
+      "name": "Java: anotação (@Override)",
+      "scope": "storage.type.annotation.java",
+      "settings": {
+        "foreground": "#fede5d",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      // Java: classe — ROXO FORTE
+      "name": "Java: classe",
+      "scope": "entity.name.type.class.java",
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // Java: public, private, static — AMARELO NEON
+      "name": "Java: modificador (public, static)",
+      "scope": [
+        "storage.modifier.access.java",
+        "storage.modifier.java"
+      ],
+      "settings": {
+        "foreground": "#fede5d"
+      }
+    },
+    {
+      // PHP: $variavel — PINK
+      "name": "PHP: variável ($var)",
+      "scope": "source.php variable",
+      "settings": {
+        "foreground": "#ff7edb"
+      }
+    },
+    {
+      // PHP: classe — ROXO FORTE
+      "name": "PHP: classe",
+      "scope": "source.php entity.name.type.class",
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // PHP: método/função — CIANO
+      "name": "PHP: método e função",
+      "scope": "source.php entity.name.function",
+      "settings": {
+        "foreground": "#36f9f6"
+      }
+    },
+    {
+      // Shell: echo, export — ROXO FORTE
+      "name": "Shell: comando built-in",
+      "scope": "support.function.builtin.shell",
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // Shell: $VARIAVEL — PINK
+      "name": "Shell: variável ($VAR)",
+      "scope": "variable.other.normal.shell",
+      "settings": {
+        "foreground": "#ff7edb"
+      }
+    },
+    {
+      // Ruby: strings — LARANJA
+      "name": "Ruby: string",
+      "scope": "source.ruby string",
+      "settings": {
+        "foreground": "#ff8b39"
+      }
+    },
+    {
+      // Ruby: constantes — VERDE NEON
+      "name": "Ruby: constante",
+      "scope": "source.ruby constant",
+      "settings": {
+        "foreground": "#2bff88"
+      }
+    },
+    {
+      // Ruby: :simbolo — CIANO
+      "name": "Ruby: símbolo (:simbolo)",
+      "scope": "source.ruby constant.other.symbol",
+      "settings": {
+        "foreground": "#03edf9"
+      }
+    },
+    {
+      // Ruby: @var — PINK
+      "name": "Ruby: variável de instância (@var)",
+      "scope": "source.ruby variable.other.readwrite.instance",
+      "settings": {
+        "foreground": "#ff7edb"
+      }
+    },
+    {
+      // Ruby: self, nil — ROXO FORTE itálico
+      "name": "Ruby: pseudo-variável (self, nil)",
+      "scope": "source.ruby variable.language",
+      "settings": {
+        "foreground": "#bf5fff",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      // Ruby: classe e módulo — ROXO FORTE
+      "name": "Ruby: módulo e classe",
+      "scope": "source.ruby entity.name.type",
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // Elixir: módulos — CIANO
+      "name": "Elixir: classes e módulos",
+      "scope": [
+        "source.elixir support.type.elixir",
+        "source.elixir meta.module.elixir entity.name.class.elixir"
+      ],
+      "settings": {
+        "foreground": "#36f9f6"
+      }
+    },
+    {
+      // Elixir: funções — ROXO FORTE
+      "name": "Elixir: funções",
+      "scope": "source.elixir entity.name.function",
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // Clojure: globals — ROXO FORTE
+      "name": "Clojure: globais e símbolos",
+      "scope": [
+        "entity.global.clojure",
+        "source.clojure meta.symbol.clojure"
+      ],
+      "settings": {
+        "foreground": "#bf5fff"
+      }
+    },
+    {
+      // Elixir: átomos/constantes — CIANO
+      "name": "Elixir: átomos e constantes",
+      "scope": [
+        "source.elixir constant.other.symbol.elixir",
+        "source.elixir constant.other.keywords.elixir"
+      ],
+      "settings": {
+        "foreground": "#36f9f6"
+      }
+    },
+    {
+      // Código INVÁLIDO — VERMELHO (erro de sintaxe)
+      "name": "Código inválido — ERRO",
+      "scope": "invalid",
+      "settings": {
+        "background": "#fe445015",
+        "foreground": "#fe4450"
+      }
+    },
+    {
+      // Código DEPRECIADO — VERMELHO suave
+      "name": "Código depreciado (obsoleto)",
+      "scope": "invalid.deprecated",
+      "settings": {
+        "background": "#fe445015",
+        "foreground": "#fe4450cc"
+      }
+    }
+  ],
+  // ============================================================================
+  // SEMANTIC TOKEN COLORS — via Language Server Protocol (LSP)
+  // ============================================================================
+  "semanticTokenColors": {
+    "enumMember": "#bf5fff", // membro de enum — ROXO FORTE
+    "variable.constant": "#2bff88", // const NOME — VERDE NEON
+    "variable.defaultLibrary": "#bf5fff", // variável da stdlib — ROXO FORTE
+    "variable.readonly": "#ff7edb", // readonly var — PINK
+    "property.readonly": "#ff7edb", // readonly prop — PINK
+    "parameter": {
+      "foreground": "#ff7edb", // parâmetro — PINK itálico
+      "fontStyle": "italic"
+    },
+    "type": "#bf5fff", // tipo — ROXO FORTE
+    "class": "#bf5fff", // classe — ROXO FORTE
+    "interface": "#bf5fff", // interface — ROXO FORTE
+    "enum": "#bf5fff", // enum — ROXO FORTE
+    "function": "#36f9f6", // função — CIANO
+    "method": "#36f9f6", // método — CIANO
+    "macro": "#bf5fff", // macro — ROXO FORTE
+    "namespace": "#bf5fff", // namespace — ROXO FORTE
+    "keyword": "#fede5d", // palavra-chave — AMARELO NEON
+    "modifier": "#fede5d", // modificador — AMARELO NEON
+    "comment": {
+      "foreground": "#848bbd", // comentário — ROXO ACINZENTADO
+      "fontStyle": "italic"
+    },
+    "string": "#ff8b39", // string — LARANJA
+    "number": "#2bff88", // número — VERDE NEON
+    "regexp": "#2bff88", // regex — VERDE NEON
+    "operator": "#fede5d", // operador — AMARELO NEON
+    "decorator": {
+      "foreground": "#fede5d", // decorator — AMARELO itálico
+      "fontStyle": "italic"
+    }
+  }
+}

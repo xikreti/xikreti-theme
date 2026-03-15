@@ -1,0 +1,45 @@
+{
+    "name": "xikreti-theme",
+    "displayName": "Xikreti",
+    "description": "A synthwave-inspired dark theme with neon green replacing red — based on SynthWave '84",
+    "version": "1.0.0",
+    "publisher": "xikreti",
+    "engines": {
+        "vscode": "^1.70.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "keywords": [
+        "theme",
+        "dark",
+        "synthwave",
+        "neon",
+        "retro",
+        "green",
+        "80s"
+    ],
+    "icon": "icon.png",
+    "galleryBanner": {
+        "color": "#241b2f",
+        "theme": "dark"
+    },
+    "contributes": {
+        "themes": [
+            {
+                "label": "Xikreti",
+                "uiTheme": "vs-dark",
+                "path": "./themes/xikreti-color-theme.json"
+            }
+        ]
+    },
+    "repository": {
+        "type": "git",
+        "url": ""
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": ""
+    },
+    "homepage": ""
+}
